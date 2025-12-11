@@ -1,1 +1,0 @@
-# Programming Environment Setup Guide
