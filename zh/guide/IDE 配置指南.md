@@ -1,28 +1,31 @@
-# 编程环境搭建向导
+# IDE 配置指南
 
-针对不同的操作系统，你可以通过本文内容以更好地帮助你安装和配置 S3GF 项目。
+针对不同的操作系统，你可以通过本文内容以更好地帮助你安装和配置 MyEngine 项目。
 
-## IDE 的选择
+## 如何选择 IDE？
 
 在不同的操作系统下，你可以选择使用任意一款 C++ 集成开发环境（IDE）来进行项目开发。以下是一些常用的 C++ IDE 选项：
 
 - [Jetbrain Clion](https://www.jetbrains.com/clion/)
 - [Visual Studio Code](https://code.visualstudio.com/)
-- [Visual Studio](https://visualstudio.microsoft.com/zh-hans/)
-- [Code::Blocks](https://www.codeblocks.org/downloads/binaries/)
+- [Visual Studio](https://visualstudio.microsoft.com/)
 
 如果你希望一次性就能搭建 C/C++ 环境，建议选择：
 
 - [Jetbrain Clion](https://www.jetbrains.com/clion/)
-- [Visual Studio](https://visualstudio.microsoft.com/zh-hans/)
+- [Visual Studio](https://visualstudio.microsoft.com/)
 
-CLion 是一个功能强大的跨平台 IDE，支持全平台（Windows、Linux、MacOS），占用空间相对较小，项目依赖于 CMake 进行构建，对应使用的编译器为 MinGW。是最适合在此平台下安装或配置 S3GF 项目的 IDE。
+CLion 是一个功能强大的跨平台 IDE，支持全平台（Windows、Linux、MacOS），占用空间相对较小，项目依赖于 CMake 进行构建，对应使用的编译器为 MinGW。是最适合在此平台下安装或配置 MyEngine 项目的 IDE。
 
 Visual Studio 对于初学者来说，比较友好，完全适配 Windows 平台。但占用空间相对较大，其对应使用的编译器为 MSVC。
 
 ## IDE 配置
 
 对于不同的 IDE，其对应的配置方式有所不同。这里就按如下主流的 IDE 进行配置。
+
+- [Jetbrain Clion](#jetbrains-clion)
+- [Visual Studio Code](#visual-studio-code)
+- [Visual Studio](#visual-studio)
 
 ### Jetbrain Clion
 
@@ -43,12 +46,17 @@ $currentUserPath = [Environment]::GetEnvironmentVariable("PATH", "User")
 $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
 ```
 
-!!! tip 
-    需要注意的是，以上配置仅对当前用户生效。
-
-    如果需要对所有用户生效，需要以管理员身份运行 Powershell 并将 `"User"` 替换为 `"Machine"` 即可。
+> 💡 **TIPS:**
+>
+>    需要注意的是，以上配置**仅对当前用户**生效。
+>
+>    如果需要对所有用户生效，需要以管理员身份运行 Powershell 并将 `"User"` 替换为 `"Machine"` 即可。
 
 
 ### Visual Studio
+
+
+
+### Visual Studio Code
 
 
