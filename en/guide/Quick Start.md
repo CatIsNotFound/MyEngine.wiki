@@ -41,7 +41,7 @@ You can clone this project from the Git repository and configure and compile the
 >
 >   > ❗ **Attention:**
 >   >
->   > &nbsp;&nbsp;&nbsp;&nbsp;For development using IDEs (such as: Clion, Visual Studio, Xcode, etc.), you do not need to consider installing the compilers mentioned above. However, some IDEs (such as: Visual Studio Code) still require the installation of the above compilers and the installation or configuration of corresponding plugins to be usable. For details, please see: [IDE Setup Guide](IDE Setup Guide.md).
+>   > &nbsp;&nbsp;&nbsp;&nbsp;For development using IDEs (such as: Clion, Visual Studio, Xcode, etc.), you do not need to consider installing the compilers mentioned above. However, some IDEs (such as: Visual Studio Code) still require the installation of the above compilers and the installation or configuration of corresponding plugins to be usable. For details, please see: [IDE Setup Guide](IDE-Setup-Guide.md).
 >   >
 >   >
 
