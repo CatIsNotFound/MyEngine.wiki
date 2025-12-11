@@ -19,7 +19,7 @@ To use this project, you need to install the following dependencies:
 - [SDL_ttf](https://github.com/libsdl-org/SDL_ttf)
 - [SDL_mixer](https://github.com/libsdl-org/SDL_mixer)
 
-Alternatively, you can directly download the precompiled dependency packages for the `x86_64` architecture from the [Github Release] page.
+Alternatively, you can directly download the precompiled dependency packages for the `x86_64` architecture from the [Requirements](https://github.com/CatIsNotFound/MyEngine/releases/tag/requirements) page.
 
 ### Installation
 
@@ -70,12 +70,12 @@ You can clone this project from the Git repository and configure and compile the
    ```shell
    cd MyEngine
    mkdir build ; cd build
-   cmake .. -DCMAKE_BUILD_TYPE="Release" -DSDL3_LIB=/path/to/SDL3 -DSDL3_IMAGE_LIB=/path/to/SDL3_image -DSDL3_MIXER_LIB=/path/to/SDL3_mixer -DSDL3_TTF_LIB=/path/to/SDL3_ttf
+   cmake .. -DCMAKE_BUILD_TYPE="Release" -DCMAKE_INSTALL_PREFIX="/path/to/MyEngine" -DSDL3_LIB=/path/to/SDL3 -DSDL3_IMAGE_LIB=/path/to/SDL3_image -DSDL3_MIXER_LIB=/path/to/SDL3_mixer -DSDL3_TTF_LIB=/path/to/SDL3_ttf
    ```
    
    > ❗ **Note:**
    >
-   > You need to replace the shared library paths for `SDL3_LIB`, `SDL3_IMAGE_LIB`, `SDL3_TTF_LIB`, and `SDL3_MIXER_LIB`.
+   > You need to replace the shared library paths for `CMAKE_INSTALL_PREFIX`, `SDL3_LIB`, `SDL3_IMAGE_LIB`, `SDL3_TTF_LIB`, and `SDL3_MIXER_LIB`.
 
 3. Compile and install the project
 
