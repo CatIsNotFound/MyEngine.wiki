@@ -1,12 +1,17 @@
 - [English](Home)
     - Quick Guide
-        - [Quick Start](en/Quick%20Start)
-        - [IDE Setup Guide](en/IDE%20Setup%20Guide)
+        - [Quick Start](Quick%20Start)
+        - [IDE Setup Guide](IDE%20Setup%20Guide)
+    - Development Guide
+        - [Project Structure](Project%20Structure)
+        - [Main Modules](Main%20Modules)
+    - [API Documents Page](API%20Documents%20Page)
+
 - [简体中文](Wiki%20主页)
     - 快速指南
-        - [快速开始](zh/快速开始)
-        - [IDE 配置指南](zh/IDE%20配置指南)
+        - [快速开始](快速开始)
+        - [IDE 配置指南](IDE%20配置指南)
     - 开发指南
-        - [项目结构](zh/项目结构)
-        - [主要模块](zh/主要模块)
-    - [API 文档](zh/API%20文档主页)    
+        - [项目结构](项目结构)
+        - [主要模块](主要模块)
+    - [API 文档](API%20文档主页)    
