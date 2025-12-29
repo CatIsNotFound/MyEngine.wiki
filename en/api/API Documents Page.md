@@ -49,7 +49,9 @@ In the root directory of this project, execute the following command to compile 
 Here we assume compiling English documentation. If you need to compile documentation in other languages, simply replace `en` with the corresponding language folder.
 
 ```shell
-cd /path/to/MyEngine/docs/en
+cd /path/to/MyEngine
+git checkout master
+cd docs/en
 doxygen Doxyfile
 ```
 
@@ -57,3 +59,20 @@ doxygen Doxyfile
 
 After compilation is complete, you can find the generated HTML documentation in the `docs/en/html` directory. Simply open the `index.html` file to view it in the browser. The same applies to selecting other language folders.
 
+## About How to Add Documentation in Other Languages
+
+> 💡 **Tips:**
+>
+> If you want to add documentation in other languages for this project, contributors or users are welcome to submit PRs.
+>
+> If you encounter any issues while adding documentation, please feel free to contact us.
+
+1. Create a corresponding language folder in the `docs` directory (e.g., French folder `fr`, etc.).
+2. In this folder, copy all files from the `templates` folder (including `Doxyfile`).
+3. Edit the `Doxyfile` file and modify the following content:
+   ```
+   PROJECT_BRIEF          = "MyEngine API Manuel de développement"
+   OUTPUT_LANGUAGE        = French
+   ```
+4. Edit all `.dox` files in the `dox` folder and translate them into the corresponding language. (Note: Currently all `.dox` files are Simplified Chinese documentation, you need to translate them into the corresponding language as needed.)
+5. After completing the translation, execute the `doxygen Doxyfile` command in your language folder to compile the documentation for preview.
