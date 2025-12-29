@@ -82,7 +82,7 @@ sudo apt install build-essential cmake ninja-build -y
 
 ```shell
 sudo dnf install cmake ninja-build -y
-sudo dnf group install "Development Tools" -y
+sudo dnf group install "development-tools" -y
 ```
 
 > 若不能使用 `dnf` 安装，请直接使用 `yum` 安装，仅在较旧的系统中可能需要使用。

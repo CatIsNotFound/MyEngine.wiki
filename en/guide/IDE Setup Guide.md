@@ -82,7 +82,7 @@ You can directly use the following command to install the corresponding build to
 
 ```shell
 sudo dnf install cmake ninja-build -y
-sudo dnf group install "Development Tools" -y
+sudo dnf group install "development-tools" -y
 ```
 
 > If you cannot use `dnf` for installation, please directly use `yum` for installation, which may only be needed in older systems.

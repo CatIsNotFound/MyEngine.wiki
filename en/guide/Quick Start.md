@@ -161,7 +161,7 @@ You can clone this project from the Git repository and configure and compile the
        auto win = new Window(&engine, "Hello world!");
        win->installPaintEvent([](Renderer* r) {
            r->fillBackground(StdColor::DarkBlue);
-           r->drawPixelText("Hello world!", {20, 20});
+           r->drawDebugText("Hello world!", {20, 20}, StdColor::White);
        });
        return engine.exec();
    }
