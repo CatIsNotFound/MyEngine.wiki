@@ -1,5 +1,7 @@
 # MyEngine 维基文档
 
+![cover](images/cover.jpg)
+
 *当前 Wiki 页面正在构建中，后续会将补充此页面。*
 
 - 快速指南
