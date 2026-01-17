@@ -81,10 +81,10 @@ port --version
 
 After that, you need to update MacPorts and install the corresponding build tools. Here we will take installing the clang-16 version of the build tools as an example:
 
-shell
+```shell
 sudo port selfupdate
 sudo port install cmake ninja clang-16 llvm-16 lldb-16
-
+```
 
 > 🖊 Tips:
 >  
@@ -100,15 +100,16 @@ sudo port install cmake ninja clang-16 llvm-16 lldb-16
 
 After the installation is complete, you can check the files in the `/opt/local/bin/` directory to confirm whether the corresponding build tools are installed successfully.
 
-shell
+```shell
 ls /opt/local/bin/ | grep cmake
 ls /opt/local/bin/ | grep ninja
 ls /opt/local/bin/ | grep clang
 ls /opt/local/bin/ | grep lldb
-
+```
 
 The output may look like this:
 
+```
 ccmake
 cmake
 ninja
@@ -127,18 +128,18 @@ clang-linker-wrapper-mp-16
 clang-move-mp-16
 clang-mp-16
 ...
-
+```
 
 Or you can directly check through the following command in MacPorts:
 
-shell
+```shell
 port list installed
 ```
 
 
 Finally, you also need to **configure system environment variables** so that you can directly use the corresponding build tools in any terminal. Here we assume you have installed the clang-16 version of the build tools. <u>*If you have installed other versions, please replace 16 with your actual main version number.*</u> Please execute the following commands in the terminal:
 
-shell
+```shell
 cat >> ~/.zshrc << EOF
 export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
 
@@ -150,10 +151,11 @@ alias lldb="lldb-mp-16"
 EOF
 
 source ~/.zshrc
-
+```
 
 After execution, please restart the terminal and re-execute the command to check if the installed version is the one you installed.
 
+```
 clang --version
 clang++ --version
 lldb --version
