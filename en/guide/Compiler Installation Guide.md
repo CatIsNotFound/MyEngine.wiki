@@ -1,4 +1,4 @@
-# GNU GCC Compiler Installation and Usage Guide
+# Compiler Installation and Usage Guide
 
 This guide will walk you through installing C/C++ compilers on different operating systems. Please choose the installation method corresponding to your operating system.
 
@@ -176,3 +176,5 @@ $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
 Where `$mingw64Path` is the path to the w64devkit toolchain you downloaded and installed.
 
 Replace `$mingw64Path` with your actual installation path.
+
+
