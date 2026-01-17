@@ -1,0 +1,163 @@
+# GNU GCC Compiler Installation and Usage Guide
+
+This guide will walk you through installing C/C++ compilers on different operating systems. Please choose the installation method corresponding to your operating system.
+
+## Installing GNU GCC Compiler on Linux
+
+On Linux systems, you can directly use the following commands to install the corresponding build tools:
+
+For Linux systems, all you need to do is install the corresponding build tools.
+
+### Debian/Ubuntu
+
+You can directly use the following commands to install the corresponding build tools:
+
+```shell
+sudo apt update
+sudo apt install build-essential cmake ninja-build -y
+```
+
+### Fedora/Redhat/CentOS
+
+You can directly use the following commands to install the corresponding build tools:
+
+```shell
+sudo dnf install cmake ninja-build -y
+sudo dnf group install "development-tools" -y
+```
+
+
+> If you cannot install using `dnf`, please use `yum` directly. This may only be necessary on older systems.
+
+### Arch Linux
+
+You can directly use the following commands to install the corresponding build tools:
+
+```shell
+sudo pacman -Syu
+sudo pacman -S cmake gcc g++ gdb make ninja-build
+```
+
+
+## Installing GNU GCC Compiler on MacOS
+
+### 1. Install Basic Command Line Tools
+
+On MacOS, please first install the basic command line tools through the following command:
+
+```shell
+xcode-select --install
+```
+
+
+This will pop up a dialog box. Please follow the prompts to download and install it online.
+
+### 2. Install Build Tools with Homebrew
+
+You can use the [homebrew](https://brew.sh/) package manager to install the corresponding build tools. You only need to execute the following commands in the terminal to complete the installation:
+
+```shell
+# Download and install Homebrew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+# Install build tools
+brew install cmake ninja-build gcc
+```
+
+> ❗ Notes:
+>  
+> **For MacOS Monterey 12 and below, it is not recommended to use Homebrew to install build tools**, as it will take too long to download and compile the build tools, and there is no 100% guarantee of successful installation.
+
+### 3. Install Build Tools with MacPorts
+
+You can also use the [MacPorts](https://www.macports.org/install.php) package manager to install the corresponding build tools.
+
+First, you need to download and install the package from the MacPorts official website (download according to different versions). The downloaded installation package is usually in `*.pkg` format.
+
+If you have already completed the installation, please open a new terminal window and execute the following command in the terminal to confirm whether MacPorts can be used in the terminal.
+
+```shell
+port --version
+```
+
+After that, you need to update MacPorts and install the corresponding build tools. Here we will take installing the gcc13 version of the build tools as an example:
+
+```shell
+sudo port selfupdate
+sudo port install cmake ninja gcc13 gdb
+```
+
+> 🖊 Tips:
+>  
+> Regarding the choice of GCC compiler version, you can choose to install `gcc13`, `gcc14`, or `gcc15` versions.
+> 
+> You can check all available GCC compiler versions through `port search gcc | grep ^gcc`.
+
+After the installation is complete, you can check the files in the `/opt/local/bin/` directory to confirm whether the corresponding build tools are installed successfully.
+
+```shell
+ls /opt/local/bin/ | grep cmake
+ls /opt/local/bin/ | grep ninja
+ls /opt/local/bin/ | grep gcc
+ls /opt/local/bin/ | grep gdb
+```
+
+The output may look like this:
+
+```
+ccmake
+cmake
+ninja
+gcc-ar-mp-13        
+gcc-mp-13           
+gcc-nm-mp-13
+gcc-ranlib-mp-13
+....
+ggdb
+ggdb-add-index
+```
+
+Or you can directly check through the following command in MacPorts:
+
+```shell
+port list installed
+```
+
+
+Finally, you also need to **configure system environment variables** so that you can directly use the corresponding build tools in any terminal. Here we assume you have installed the gcc13 version of the build tools. <u>*If you have installed other versions, please replace 13 with your actual main version number.*</u> Please execute the following commands in the terminal:
+
+```shell
+cat >> ~/.zshrc << EOF
+export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
+
+alias gcc="gcc-mp-13"
+alias g++="g++-mp-13"
+alias gcc="gcc-mp-13"
+alias gdb="ggdb"
+EOF
+```
+
+After execution, please restart the terminal and re-execute the command to check if it is the GNU GCC compiler, **not the Apple Clang compiler**.
+
+```
+gcc --version
+g++ --version
+gdb --version
+```
+
+## Installing w64devkit Toolchain on Windows
+
+You can download and install the [w64devkit toolchain](https://github.com/skeeto/w64devkit/releases/latest).
+
+After installation, you only need to configure the system environment variables so that you can directly use the MinGW compiler build tools in any terminal. The specific script is as follows:
+
+```powershell
+$mingw64Path = "\path\to\w64devkit"
+$newPath = "$mingw64Path\bin"
+$currentUserPath = [Environment]::GetEnvironmentVariable("PATH", "User")
+[Environment]::SetEnvironmentVariable("PATH", "$currentUserPath;$newPath", "User")
+$env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
+```
+
+Where `$mingw64Path` is the path to the w64devkit toolchain you downloaded and installed.
+
+Replace `$mingw64Path` with your actual installation path.

@@ -1,4 +1,4 @@
-<details>
+<details open>
   <summary>English</summary>
 
   - Quick Guide
@@ -11,7 +11,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>简体中文</summary>
 
   - 快速指南

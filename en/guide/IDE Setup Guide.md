@@ -65,44 +65,11 @@ $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
 
 #### Install Build Tools (Linux)
 
-On Linux systems, all you need to do is install the corresponding build tools.
-
-##### Debian/Ubuntu 
-
-You can directly use the following command to install the corresponding build tools:
-
-```shell
-sudo apt update
-sudo apt install build-essential cmake ninja-build -y
-```
-
-##### Fedora/Redhat/CentOS
-
-You can directly use the following command to install the corresponding build tools:
-
-```shell
-sudo dnf install cmake ninja-build -y
-sudo dnf group install "development-tools" -y
-```
-
-> If you cannot use `dnf` for installation, please directly use `yum` for installation, which may only be needed in older systems.
-
-##### Arch Linux
-
-You can directly use the following command to install the corresponding build tools:
-
-```shell
-sudo pacman -Syu
-sudo pacman -S cmake gcc g++ gdb make ninja-build
-```
+For specific installation methods, please refer to [Compiler Installation Guide](Compiler%20Installation%20Guide).
 
 #### Install Build Tools (MacOS)
 
-On MacOS systems, the `Clang` compiler is usually installed by default. If not installed, please directly use the following command and find the option containing `Clang` to install:
-
-```shell
-xcode-select --install
-```
+For specific installation methods, please refer to [Compiler Installation Guide](Compiler%20Installation%20Guide).
 
 
 #### How to Import MyEngine Project?

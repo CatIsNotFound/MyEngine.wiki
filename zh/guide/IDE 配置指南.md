@@ -65,45 +65,11 @@ $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
 
 #### 安装构建编译工具（Linux）
 
-对于 Linux 系统下，你需要做的就是安装对应的构建工具。
-
-##### Debian/Ubuntu 
-
-你可以直接使用如下命令安装对应的构建工具：
-
-```shell
-sudo apt update
-sudo apt install build-essential cmake ninja-build -y
-```
-
-##### Fedora/Redhat/CentOS
-
-你可以直接使用如下命令安装对应的构建工具：
-
-```shell
-sudo dnf install cmake ninja-build -y
-sudo dnf group install "development-tools" -y
-```
-
-> 若不能使用 `dnf` 安装，请直接使用 `yum` 安装，仅在较旧的系统中可能需要使用。
-
-##### Arch Linux
-
-你可以直接使用如下命令安装对应的构建工具：
-
-```shell
-sudo pacman -Syu
-sudo pacman -S cmake gcc g++ gdb make ninja-build
-```
+具体安装方法请参考 [编译器安装 GNU GCC 及使用向导**](编译器安装向导)。
 
 #### 安装构建编译工具（MacOS）
 
-在 MacOS 系统下，通常应当会默认安装 `Clang` 编译器。若未安装，请直接使用如下命令，并找到包含 `Clang` 的选项并安装：
-
-```shell
-xcode-select --install
-```
-
+具体安装方法请参考 [编译器安装 GNU GCC 及使用向导**](编译器安装向导)。
 
 #### 如何导入 MyEngine 项目？
 
