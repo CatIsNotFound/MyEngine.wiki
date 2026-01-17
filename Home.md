@@ -9,6 +9,7 @@
 - Quick Guide
     - [Quick Start](Quick%20Start)
     - [IDE Setup Guide](IDE%20Setup%20Guide)
+    - [Compiler Installation Guide](Compiler%20Installation%20Guide)
 - Development Guide
     - [Project Structure (Uncompleted)](Project%20Structure)
     - [Main Modules (Uncompleted)](Main%20Modules)
