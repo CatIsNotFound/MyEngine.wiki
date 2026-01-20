@@ -2,6 +2,11 @@
 
 This guide will walk you through installing C/C++ compilers on different operating systems. Please choose the installation method corresponding to your operating system.
 
+- [Installing GNU GCC Compiler on Linux](#installing-gnu-gcc-compiler-on-linux)
+- [Installing Apple Clang Compiler on MacOS](#installing-apple-clang-compiler-on-macos)
+- [Installing Visual Studio Build Tools on Windows](#installing-visual-studio-build-tools-on-windows)
+- [Installing w64devkit Toolchain on Windows](#installing-w64devkit-toolchain-on-windows)
+
 ## Installing GNU GCC Compiler on Linux
 
 On Linux systems, you can directly use the following commands to install the corresponding build tools:
@@ -143,9 +148,8 @@ Finally, you also need to **configure system environment variables** so that you
 cat >> ~/.zshrc << EOF
 export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
 
-alias clang="clang-16"
-alias clang++="clang++-mp-16"
 alias clang="clang-mp-16"
+alias clang++="clang++-mp-16"
 alias lldb="lldb-mp-16"
 ...
 EOF
@@ -160,6 +164,26 @@ clang --version
 clang++ --version
 lldb --version
 ```
+
+## Installing Visual Studio Build Tools on Windows
+
+[Download Visual Studio Build Tools](https://aka.ms/vs/stable/vs_BuildTools.exe). After downloading, launch the installer.
+
+You can directly select **Desktop development with C++** in the **Workloads** tab to install.
+
+If you prefer a minimal installation, you can only install the following components in the **Individual components** tab:
+
+- MSVC v143 - VS 2022 C++ x64/x86 Build Tools...
+- MSVC Build Tools for x64/x86 (Latest version)
+- Windows 11 SDK (10.0.26100.6901)
+- MSVC AddressSanitizer
+
+After installation is complete, you can usually find the [Visual Studio 2026] folder in the Start menu. After expanding it, you will find programs similar to the following:
+
+- x64 Native Tools Command Prompt for VS
+- x64_x86 Cross Tools Command Prompt for VS
+- x86 Native Tools Command Prompt for VS
+- x86_x64 Cross Tools Command Prompt for VS
 
 ## Installing w64devkit Toolchain on Windows
 
