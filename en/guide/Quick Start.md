@@ -163,6 +163,7 @@ You can clone this project from the Git repository and configure and compile the
            r->fillBackground(StdColor::DarkBlue);
            r->drawDebugText("Hello world!", {20, 20}, StdColor::White);
        });
+       win->show();
        return engine.exec();
    }
    ```
