@@ -12,14 +12,16 @@
 
 ### Environment Dependencies
 
-To use this project, you need to install the following dependencies:
+To use this project, you need to install the following dependencies. You can install the dependency libraries in one go directly through the [Github Release](https://github.com/CatIsNotFound/MyEngine/releases/tag/requirements) or [Gitee Release](https://gitee.com/CatIsNotFound/MyEngine/releases/tag/requirements) page:
 
 - [SDL](https://github.com/libsdl-org/SDL)
 - [SDL_image](https://github.com/libsdl-org/SDL_image)
 - [SDL_ttf](https://github.com/libsdl-org/SDL_ttf)
 - [SDL_mixer](https://github.com/libsdl-org/SDL_mixer)
 
-Alternatively, you can directly download the precompiled dependency packages for the `x86_64` architecture from the [Requirements](https://github.com/CatIsNotFound/MyEngine/releases/tag/requirements) page.
+Optional dependencies: (p.s: Required for MacOS)
+- [FMT](https://github.com/fmtlib/fmt.git)
+- [HowardHinnant Date](https://github.com/HowardHinnant/date.git) (Not recommended for Windows)
 
 ### Installation
 
@@ -65,6 +67,26 @@ You can clone this project from the Git repository and configure and compile the
 
    ```shell
    git clone https://gitee.com/CatIsNotFound/MyEngine
+   ```
+
+   If you need to install dependency libraries, execute the following command after cloning the project:
+   
+   ```shell
+   cd MyEngine
+   git submodule update --init --remote
+   ```
+   
+   If you only want to install one or two dependency libraries (such as the `fmt` library and `date` library), execute the following command in the terminal:
+
+   ```shell
+   cd MyEngine
+   git submodule update --init --remote libs/fmt libs/date
+   ```
+
+   If you need to view all submodules of the project, execute the following command in the terminal:
+
+   ```shell
+   git submodule
    ```
 
 2. Configure the project using CMake
@@ -119,7 +141,6 @@ You can clone this project from the Git repository and configure and compile the
    add_executable(${PROJECT_NAME}
          main.cpp
    )
-   
    target_link_libraries(${PROJECT_NAME} PRIVATE
          SDL3::SDL3
          SDL3_image::SDL3_image
@@ -127,6 +148,15 @@ You can clone this project from the Git repository and configure and compile the
          SDL3_mixer::SDL3_mixer
          MyEngine::MyEngine
    )
+
+    set_target_properties(${PROJECT_NAME} PROPERTIES
+        RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
+    )
+
+    # TODO: If the project requires resources, remove the following comment
+    # add_custom_command(TARGET ${PROJECT_NAME} POST_BUILD
+    #         COMMAND ${CMAKE_COMMAND} -E copy_directory ${CMAKE_SOURCE_DIR}/assets ${CMAKE_BINARY_DIR}/bin/assets
+    # )
 
    if (WIN32)
    set(POST_BUILD_COMMANDS
@@ -183,7 +213,7 @@ You can clone this project from the Git repository and configure and compile the
 4. After executing the above commands, the following output information will be displayed in the terminal:
 
    ```
-   MyEngine v0.1.1-beta (Based on SDL 3.3.0)
+   MyEngine v0.1.3-beta (Based on SDL 3.3.0)
    For more information, visit: https://github.com/CatIsNotFound/MyEngine
                               https://gitee.com/CatIsNotFound/MyEngine
 
