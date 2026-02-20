@@ -1,48 +1,54 @@
 # IDE Setup Guide
 
-This article will help you install and configure the MyEngine project on different operating systems.
+For different operating systems, you can use this document to better help you install and configure the MyEngine project.
+
+- [How to Choose an IDE?](#how-to-choose-an-ide)
+- [IDE Configuration](#ide-configuration)
+    - [JetBrains CLion](#jetbrains-clion)
+    - [Visual Studio Code](#visual-studio-code)
+    - [Visual Studio](#visual-studio)
 
 ## How to Choose an IDE?
 
-On different operating systems, you can choose any C++ Integrated Development Environment (IDE) for project development. Here are some common C++ IDE options:
+Under different operating systems, you can choose any C++ Integrated Development Environment (IDE) for project development. Here are some commonly used C++ IDE options:
 
-- [Jetbrain Clion](https://www.jetbrains.com/clion/)
+- [JetBrains CLion](https://www.jetbrains.com/clion/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
 
-If you want to set up a C/C++ environment all at once, we recommend:
+If you want to set up a C/C++ environment in one go, it is recommended to choose:
 
-- [Jetbrain Clion](https://www.jetbrains.com/clion/)
+- [JetBrains CLion](https://www.jetbrains.com/clion/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
 
-CLion is a powerful cross-platform IDE that supports all platforms (Windows, Linux, MacOS), has a relatively small footprint, and relies on CMake for project building with MinGW as the corresponding compiler. It is the most suitable IDE for installing or configuring the MyEngine project on this platform.
+CLion is a powerful cross-platform IDE that supports all platforms (Windows, Linux, MacOS), has a relatively small footprint, and the project relies on CMake for building, with the corresponding compiler being MinGW. It is the most suitable IDE for installing or configuring the MyEngine project on this platform.
 
-Visual Studio is beginner-friendly and fully compatible with the Windows platform. However, it has a relatively large footprint and uses MSVC as the corresponding compiler.
+Visual Studio is beginner-friendly and fully compatible with the Windows platform. However, it has a relatively large footprint, and its corresponding compiler is MSVC.
 
 ## IDE Configuration
 
-Different IDEs have different configuration methods. Here are configurations for the following mainstream IDEs:
+Different IDEs have different configuration methods. Here are the configurations for the following mainstream IDEs:
 
-- [Jetbrain Clion](#jetbrains-clion)
+- [JetBrains CLion](#jetbrains-clion)
 - [Visual Studio Code](#visual-studio-code)
 - [Visual Studio](#visual-studio)
 
-### Jetbrain Clion
+### JetBrains CLion
 
 #### Configure Environment Variables (Windows)
 
 > ℹ️ **Note:**
 >
-> On Windows systems, you don't need to install additional build tools like MinGW, Ninja, or CMake; Clion already has built-in corresponding build tools.
+> On Windows systems, you do not need to install additional build tools such as MinGW, Ninja, or CMake, as CLion has built-in corresponding build tools.
 >
 
 All you need to do is configure the **system environment variables** so that you can directly use the corresponding build tools in any terminal.
 
-You can directly right-click the Windows icon, select the `System` menu item, and open `Advanced system settings` in the settings. In the system properties window that pops up, click the `Environment Variables` button. Next, you will need to add the path to Clion's corresponding build tools to the system environment variables. Usually, you only need to add to the `Path` environment variable.
+You can right-click the Windows icon, select the `System` menu item, and open `Advanced system settings` in the settings. In the pop-up System Properties window, click the `Environment Variables` button. Next, you need to add the path to CLion's corresponding build tools to the system environment variables. Usually, you only need to add it to the `Path` environment variable.
 
-Of course, you can also directly run a script in PowerShell to add the path to Clion's corresponding build tools to the system environment variables. Here's how:
+Alternatively, you can directly run a script in PowerShell to add the path to CLion's corresponding build tools to the system environment variables. The specific steps are as follows:
 
-Please directly create any file (for example: `set-clion-path.ps1`), execute the following command in PowerShell to add the path to Clion's corresponding build tools to the system environment variables. Before executing the following command, **remember to replace `$clionPath` with your own Clion installation path.**
+Create a new file (e.g., `set-clion-path.ps1`), and execute the following command in PowerShell to add the path to CLion's corresponding build tools to the system environment variables. Before executing the following command, **remember to replace `$clionPath` with your own CLion installation path.**
 
 ```powershell
 # Need to modify $clionPath to your own path.
@@ -59,36 +65,35 @@ $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "User")
 
 > 💡 **TIPS:**
 >
->    Note that the above configuration only takes effect for the **current user**.
+> Note that the above configuration **only takes effect for the current user**.
 >
->    If you need it to take effect for all users, you need to run PowerShell as an administrator and replace `"User"` with `"Machine"`.
+> If you need it to take effect for all users, run PowerShell as an administrator and replace `"User"` with `"Machine"`.
 
-#### Install Build Tools (Linux)
+#### Install Build and Compilation Tools (Linux)
 
-For specific installation methods, please refer to [Compiler Installation Guide](Compiler%20Installation%20Guide).
+For specific installation methods, please refer to [Compiler Installation GNU GCC and Usage Guide](Compiler Installation Guide).
 
-#### Install Build Tools (MacOS)
+#### Install Build and Compilation Tools (MacOS)
 
-For specific installation methods, please refer to [Compiler Installation Guide](Compiler%20Installation%20Guide).
+For specific installation methods, please refer to [Compiler Installation GNU GCC and Usage Guide](Compiler Installation Guide).
 
+#### How to Import the MyEngine Project?
 
-#### How to Import MyEngine Project?
-
-Please directly open the terminal and configure, compile, and install the project according to the [Quick Start → Source Repository Installation](Quick%20Start/#source-repository-installation) section in the article.
+Open the terminal directly and follow the [Quick Start → Source Repository Installation](Quick Start/#source-repository-installation) section in the document to configure, compile, and install the project.
 
 ### Visual Studio
 
 #### Installation
 
-If you have never installed [Visual Studio](https://visualstudio.microsoft.com/), please directly open the Visual Studio Installer.
+If you have never installed [Visual Studio](https://visualstudio.microsoft.com/), open the Visual Studio Installer directly.
 
 - In the `Available` tab, select any IDE and click the `Install` button.
 
 - In the `Workloads` tab, select the `Desktop development with C++` and `C++ development tools for Linux and Mac` workloads.
 
-- In the `Installation Location` tab, modify the `Product` installation path, then click the `Install` button and wait for the download and installation to complete.
+- In the `Installation location` tab, modify the `Product` installation path, then click the `Install` button and wait for the download and installation to complete.
 
-If you have already installed Visual Studio, please click `Tools` → `Get Tools and Features` in the menu bar to launch the Visual Studio Installer.
+If you have already installed Visual Studio, click `Tools` -> `Get Tools and Features` in the menu bar to launch the Visual Studio Installer.
 
 - Select your IDE and click the `Modify` button.
 
@@ -98,22 +103,20 @@ If you have already installed Visual Studio, please click `Tools` → `Get Tools
 
 - Click the `Install` button to install the CMake component.
 
+#### How to Import the MyEngine Project?
 
-#### How to Import MyEngine Project?
-
-Please open the command line `Developer PowerShell for VS` or `Developer Command Prompt for VS` (located in the `Visual Studio` folder in the Start menu) and configure, compile, and install the project according to the [Quick Start → Source Repository Installation](Quick%20Start/#source-repository-installation) section in the article.
+Open the command line `Developer PowerShell for VS` or `Developer Command Prompt for VS` (located in the `Visual Studio` folder in the Start menu), and follow the [Quick Start → Source Repository Installation](Quick Start/#source-repository-installation) section in the document to configure, compile, and install the project.
 
 ### Visual Studio Code
 
 For configuration, please refer to the following links:
 
-- [Configure Visual Studio Code with MinGW on Windows](https://code.visualstudio.com/docs/cpp/config-mingw)
+- [Using MinGW with Visual Studio Code on Windows](https://code.visualstudio.com/docs/cpp/config-mingw)
 
-- [Configure Visual Studio Code with MSVC on Windows](https://code.visualstudio.com/docs/cpp/config-msvc)
+- [Using MSVC with Visual Studio Code on Windows](https://code.visualstudio.com/docs/cpp/config-msvc)
 
-- [Configure Visual Studio Code with Clang on MacOS](https://code.visualstudio.com/docs/cpp/config-clang-mac)
+- [Using Clang with Visual Studio Code on MacOS](https://code.visualstudio.com/docs/cpp/config-clang-mac)
 
-#### How to Import MyEngine Project?
+#### How to Import the MyEngine Project?
 
-Please directly open the terminal and configure, compile, and install the project according to the [Quick Start → Source Repository Installation](Quick%20Start/#source-repository-installation) section in the article.
-
+Open the terminal directly and follow the [Quick Start → Source Repository Installation](Quick Start/#source-repository-installation) section in the document to configure, compile, and install the project.

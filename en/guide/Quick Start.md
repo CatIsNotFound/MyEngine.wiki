@@ -39,6 +39,8 @@ You can clone this project from the Git repository and configure and compile the
 >    - GCC/G++ (Linux/MacOS)
 >    - Clang (Linux/MacOS)
 >
+> For specific installation instructions, please refer to the [Compiler Installation Guide](Compiler%20Installation%20Guide).
+>
 >   > ❗ **Attention:**
 >   >
 >   > &nbsp;&nbsp;&nbsp;&nbsp;For development using IDEs (such as: Clion, Visual Studio, Xcode, etc.), you do not need to consider installing the compilers mentioned above. However, some IDEs (such as: Visual Studio Code) still require the installation of the above compilers and the installation or configuration of corresponding plugins to be usable. For details, please see: [IDE Setup Guide](IDE-Setup-Guide).
@@ -50,7 +52,7 @@ You can clone this project from the Git repository and configure and compile the
 >
 >  Under Linux system, you need to select the corresponding package manager according to the distribution version used. Usually, it may be: `apt` `dnf` `yum` `pacman`;
 >
->  Under MacOS system, you can use other package managers such as `choco`.
+>  Under MacOS system, you can use other package managers such as Homebrew (`brew`), MacPorts (`port`), etc.
 >
 
 1. Clone the project using Git
@@ -193,3 +195,5 @@ You can clone this project from the Git repository and configure and compile the
    ```
 
    At the same time, a dark blue window will be displayed with "Hello world!" written in the upper left corner. If it displays normally, it means you have succeeded!
+
+   ![screenshot](../../images/screenshot.png)

@@ -2,6 +2,12 @@
 
 针对不同的操作系统，你可以通过本文内容以更好地帮助你安装和配置 MyEngine 项目。
 
+- [如何选择 IDE？](#如何选择-ide)
+- [IDE 配置](#ide-配置)
+    - [Jetbrain Clion](#jetbrain-clion)
+    - [Visual Studio Code](#visual-studio-code)
+    - [Visual Studio](#visual-studio)
+
 ## 如何选择 IDE？
 
 在不同的操作系统下，你可以选择使用任意一款 C++ 集成开发环境（IDE）来进行项目开发。以下是一些常用的 C++ IDE 选项：

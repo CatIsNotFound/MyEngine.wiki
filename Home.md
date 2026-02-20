@@ -11,6 +11,5 @@
     - [IDE Setup Guide](IDE%20Setup%20Guide)
     - [Compiler Installation Guide](Compiler%20Installation%20Guide)
 - Development Guide
-    - [Project Structure (Uncompleted)](Project%20Structure)
-    - [Main Modules (Uncompleted)](Main%20Modules)
+    - [Project Structure](Project%20Structure)
 - [API Documents Page](API%20Documents%20Page)

@@ -99,9 +99,9 @@ sudo port install cmake ninja clang-16 llvm-16 lldb-16
 >
 > For example: To install clang 21 version and its toolchain, you need to execute the following command:
 > 
-> shell
+> ```shell
 > sudo port install cmake ninja clang-21 llvm-21 lldb-21
-> 
+> ```
 
 After the installation is complete, you can check the files in the `/opt/local/bin/` directory to confirm whether the corresponding build tools are installed successfully.
 
